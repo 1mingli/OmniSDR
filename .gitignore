@@ -1,0 +1,46 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# PyInstaller / build outputs
+build/
+dist/
+
+# Runtime caches, recordings, and personal local config
+settings.json
+favorites.json
+recordings/
+_tile_cache/
+_tmp/
+
+# Optional external binaries (rtlsdr.dll / dsd-fme)
+bin/
+tools/
+
+# Large SDR IQ / audio captures
+*.cu8
+*.cf32
+*.fc32
+*.iq
+*.raw
+*.wav
+*.mp3
+*.flac
+*.bin
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
