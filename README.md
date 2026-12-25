@@ -2,7 +2,12 @@
 
 基于 Python、PyQt5、PyQtGraph 与 RTL-SDR 的桌面多制式软件无线电（SDR）接收与 1090 MHz ADS-B 航空雷达应用。
 
-采用**通用无线电**与 **1090 MHz ADS-B** 双模式界面架构，面向 Windows 平台（原生 `winmm.dll` 低延迟音频输出，无需安装 PyAudio / VB-Cable）。
+采用**通用无线电**与 **1090 MHz ADS-B** 双模式界面架构，面向 Windows 平台。
+
+便携版下载
+1. 前往仓库右侧 **Releases** 页面，下载 `OmniSDR-win64-portable.zip`；
+2. 解压到任意不含中文特殊符号的本地目录，双击 `OmniSDR.exe` 即可运行；
+3. 首次连接 RTL-SDR 硬件时，请确保已用 [Zadig](https://zadig.akeo.ie/) 安装 WinUSB 驱动。
 
 ---
 
@@ -146,7 +151,7 @@ DMR 模式依赖开源项目 [dsd-fme](https://github.com/lwvmobile/dsd-fme)（�
 
 ## 合规说明
 
-本项目仅用于无线电信号处理学习与**纯被动接收监听**，不具备发射功能，也不包含对任何加密通信的破解能力（加密 DMR 语音帧由解码器自动静音）。使用前请遵守所在国家与地区的无线电管理法律法规。
+本项目仅用于无线电信号处理学习与**纯被动接收监听**，不具备发射功能，也不包含对任何加密通信的破解能力。使用前请遵守所在国家与地区的无线电管理法律法规。
 
 ## License
 
